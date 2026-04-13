@@ -1,0 +1,23 @@
+body {
+    background:#111;
+    color:white;
+    font-family: Arial;
+    text-align:center;
+}
+
+input, button {
+    padding:8px;
+    margin:5px;
+}
+
+table {
+    margin:auto;
+    border-collapse: collapse;
+    width:80%;
+}
+
+th, td {
+    border:1px solid white;
+    padding:8px;
+}
+a { color: lightgreen; }

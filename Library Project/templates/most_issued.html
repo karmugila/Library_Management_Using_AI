@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Most Issued Book</title>
+</head>
+<body>
+
+<h2>📊 Most Issued Book</h2>
+
+{% if book %}
+<p><b>Name:</b> {{ book[0] }}</p>
+<p><b>Author:</b> {{ book[1] }}</p>
+<p><b>Issued:</b> {{ book[2] }}</p>
+{% else %}
+<p>No book issued yet</p>
+{% endif %}
+
+<a href="/dashboard">⬅ Back</a>
+
+</body>
+</html>

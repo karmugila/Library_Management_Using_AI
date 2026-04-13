@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>📚 Library Dashboard</h1>
+
+<a href="/most-issued">📊 Most Issued Book</a> |
+<a href="/logout">Logout</a>
+
+<form method="post" action="/add">
+    <input name="name" placeholder="Book Name" required>
+    <input name="author" placeholder="Author" required>
+    <input name="quantity" type="number" required>
+    <button>Add Book</button>
+</form>
+
+<table border="1">
+<tr>
+<th>ID</th><th>Name</th><th>Author</th><th>Qty</th><th>Issued</th><th>Action</th>
+</tr>
+
+{% for book in books %}
+<tr>
+<td>{{ book[0] }}</td>
+<td>{{ book[1] }}</td>
+<td>{{ book[2] }}</td>
+<td>{{ book[3] }}</td>
+<td>{{ book[4] }}</td>
+<td>
+<a href="/issue/{{ book[0] }}">Issue</a> |
+<a href="/return/{{ book[0] }}">Return</a>
+</td>
+</tr>
+{% endfor %}
+</table>
+
+</body>
+</html>
